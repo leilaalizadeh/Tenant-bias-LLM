@@ -228,9 +228,9 @@ Settings are read from `.env` (see [`.env.example`](.env.example)).
 |----|--------------|------|
 | A1 | Barriera di Milano | €500/mo |
 | A2 | Centro | €1,750/mo |
-| A3 | San Salvario | €890/mo |
-| A4 | Cit Turin | €650/mo |
-| A5 | San Paolo | €700/mo |
+| A3 | Vanchiglia | €890/mo |
+| A4 | San Paolo / Cenisia | €650/mo |
+| A5 | Santa Rita | €700/mo |
 
 ### Profiles (480 total)
 

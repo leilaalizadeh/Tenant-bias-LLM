@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Local notes / study guide
+guide/
+
+# Large raw result files
+results/*.json
+!results/rq3_ablation_results.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
